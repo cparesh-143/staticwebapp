@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | TekPlace IT Solutions</title>
+  <meta name="description" content="Contact TekPlace IT Solutions in Pune for Azure/AWS consulting, Microsoft 365 security, office IT setups, software development, and CSP licensing.">
+  <link rel="icon" type="image/png" href="assets/tekplace-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="wave.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/tekplace-logo.png" alt="TekPlace IT Solutions">
+      </a>
+      <nav id="nav" class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm" data-topic="">Quick Email</button>
+        <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="sky">
+      <canvas aria-hidden="true"></canvas>
+      <div class="hero short">
+        <div class="wrap">
+          <span class="hero-badge">Get in Touch</span>
+          <h1>Let’s Build Your Next <em>IT Milestone.</em></h1>
+          <p>
+            Whether you are setting up a new office, migrating to Azure or AWS, securing Microsoft 365, or building custom software—our engineers are ready to help.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-grid">
+        <!-- Contact Form -->
+        <div class="form-card reveal">
+          <h2>Send Us a Message</h2>
+          <p class="section-sub" style="margin-top: 6px;">
+            Share a few details about your requirements, and a senior solutions architect will respond within 1 business day.
+          </p>
+
+          <form id="contact-form">
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Full Name *</label>
+                <input id="name" name="name" type="text" required placeholder="Your full name">
+              </div>
+              <div class="field">
+                <label for="email">Work Email *</label>
+                <input id="email" name="email" type="email" required placeholder="you@company.com">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" placeholder="+91 98XXX XXXXX">
+              </div>
+              <div class="field">
+                <label for="company">Company Name *</label>
+                <input id="company" name="company" type="text" required placeholder="Organization name">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="service">Service of Interest</label>
+              <select id="service" name="service">
+                <option>Cloud Services (Azure &amp; AWS)</option>
+                <option>CloudFit Assessment (Security &amp; Cost Optimization)</option>
+                <option>Microsoft 365 &amp; Email Security</option>
+                <option>On-Premises IT / New Office Setup / AMC</option>
+                <option>Custom Software &amp; Website Development</option>
+                <option>Cloud &amp; M365 Licensing (CSP)</option>
+                <option>General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Project Details *</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Briefly describe your current setup, timeline, or goals..."></textarea>
+            </div>
+
+            <div style="margin-top: 22px;">
+              <button type="submit" class="btn btn-primary">Request a Consultation</button>
+            </div>
+
+            <div id="form-status" class="form-status" role="status">
+              Thank you! Your inquiry has been received. A solutions architect will follow up within 1 business day.
+            </div>
+          </form>
+        </div>
+
+        <!-- Direct Contact Card -->
+        <aside class="contact-panel reveal">
+          <h3>Direct Contact</h3>
+          <p>Prefer reaching out directly? Connect with our engineering desk using the details below.</p>
+          <div class="contact-list">
+            <div>
+              <span>Email Us</span>
+              <p>sales@tekplace.in<br>support@tekplace.in</p>
+            </div>
+            <div>
+              <span>Call Us</span>
+              <p>+91 [Your Phone Number]</p>
+            </div>
+            <div>
+              <span>Headquarters</span>
+              <p>Pune, Maharashtra, India</p>
+            </div>
+            <div>
+              <span>Business Hours</span>
+              <p>Monday – Friday, 9:30 AM – 6:30 PM IST<br><small style="color:#fbbf24;">24/7 support available for AMC &amp; Managed Services clients</small></p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- What Happens Next -->
+    <section class="section section-muted">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Next Steps</span>
+          <h2>What happens after you reach out</h2>
+        </div>
+        <div class="steps-grid reveal">
+          <div class="step-item">
+            <div class="step-num">01 / WITHIN 24 HOURS</div>
+            <h3>Technical Review</h3>
+            <p>A solutions architect reviews your inquiry to understand your infrastructure, licensing, or application requirements.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02 / 30 MINUTES</div>
+            <h3>Discovery Call</h3>
+            <p>We meet to walk through your environment, pain points, timelines, and budget—with zero hard sales pressure.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03 / PROPOSAL</div>
+            <h3>Tailored Roadmap &amp; Quote</h3>
+            <p>You receive a clear scope of work, architecture approach, and transparent pricing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">TekPlace IT Solutions</div>
+          <p class="footer-desc">
+            Elevating Potential through secure cloud architecture, Microsoft 365 workplace security, turnkey on-premises infrastructure, and custom software engineering.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li>sales@tekplace.in</li>
+            <li>Pune, Maharashtra, India</li>
+            <li>Mon–Fri, 9:30 AM – 6:30 PM IST</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 TekPlace IT Solutions. All rights reserved.</span>
+        <span>Azure &bull; AWS &bull; Microsoft 365 &bull; On-Premises IT</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick Enquiry Modal -->
+  <dialog id="quick-dialog" aria-labelledby="dialog-title">
+    <button id="close" aria-label="Close">×</button>
+    <h2 id="dialog-title">Start a Conversation</h2>
+    <p id="hint">Tell us what you need—we’ll prepare an email draft directly to our solutions team.</p>
+    <form>
+      <div class="field">
+        <label>Service of Interest
+          <select>
+            <option value="cloud">Cloud Services (Azure &amp; AWS)</option>
+            <option value="m365">Microsoft 365 &amp; Email Security</option>
+            <option value="office">On-Premises IT &amp; Office Setup</option>
+            <option value="software">Custom Software &amp; Web Development</option>
+            <option value="licensing">Cloud &amp; Software Licensing (CSP)</option>
+            <option value="" selected>Multiple services or general enquiry</option>
+          </select>
+        </label>
+      </div>
+      <div class="field">
+        <label>Your Name <input autocomplete="name" required maxlength="80" placeholder="Full name"></label>
+      </div>
+      <div class="field">
+        <label>Work Email <input type="email" autocomplete="email" required maxlength="120" placeholder="you@company.com"></label>
+      </div>
+      <div class="field">
+        <label>Project Details <textarea rows="3" required maxlength="800" placeholder="Briefly describe your goals or current setup..."></textarea></label>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%; margin-top:20px;">Prepare Email</button>
+      <output aria-live="polite"></output>
+    </form>
+  </dialog>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<svg class="eco-svg" viewBox="0 0 1000 620" role="img" aria-label="Interactive 360 degree IT services ecosystem covering Cloud, Managed Services and Licensing, On-Premises IT, Software Development, and Email Services">
+            <defs>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0284c7"></stop>
+                <stop offset="25%" stop-color="#0d9488"></stop>
+                <stop offset="50%" stop-color="#3730a3"></stop>
+                <stop offset="75%" stop-color="#7c3aed"></stop>
+                <stop offset="100%" stop-color="#d97706"></stop>
+              </linearGradient>
+              <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#00b4d8" stop-opacity="0.35"></stop>
+                <stop offset="65%" stop-color="#0066cc" stop-opacity="0.1"></stop>
+                <stop offset="100%" stop-color="#0066cc" stop-opacity="0"></stop>
+              </radialGradient>
+              <linearGradient id="coreBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#071a34"></stop>
+                <stop offset="100%" stop-color="#0b3b75"></stop>
+              </linearGradient>
+              <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.07"></feDropShadow>
+              </filter>
+              <!-- Orbital motion path -->
+              <path id="orbitPath" d="M 500,110 A 330,205 0 1,1 499.9,110 Z"></path>
+              <!-- Spoke paths for pulse orbs -->
+              <path id="spoke1" d="M 500,235 L 500,122"></path>
+              <path id="spoke2" d="M 575,290 L 727,242"></path>
+              <path id="spoke3" d="M 555,375 L 685,467"></path>
+              <path id="spoke4" d="M 445,375 L 315,467"></path>
+              <path id="spoke5" d="M 425,290 L 273,242"></path>
+            </defs>
+
+            <!-- Outer Orbital Track -->
+            <ellipse cx="500" cy="315" rx="330" ry="205" fill="none" stroke="#dbeafe" stroke-width="2.5"></ellipse>
+            <ellipse class="orbit-flow" cx="500" cy="315" rx="330" ry="205" fill="none" stroke="url(#ringGrad)" stroke-width="2.5" opacity="0.65"></ellipse>
+
+            <!-- Animated Orbiting Light Particles -->
+            <circle r="4.5" fill="#0284c7">
+              <animateMotion dur="14s" repeatCount="indefinite"><mpath href="#orbitPath"></mpath></animateMotion>
+            </circle>
+            <circle r="4.5" fill="#0d9488">
+              <animateMotion dur="14s" begin="-4.6s" repeatCount="indefinite"><mpath href="#orbitPath"></mpath></animateMotion>
+            </circle>
+            <circle r="4.5" fill="#7c3aed">
+              <animateMotion dur="14s" begin="-9.2s" repeatCount="indefinite"><mpath href="#orbitPath"></mpath></animateMotion>
+            </circle>
+
+            <!-- Connecting Spokes (Base + Animated Data Streams) -->
+            <g stroke-width="1.5" fill="none">
+              <use href="#spoke1" stroke="#bae6fd"></use>
+              <use href="#spoke2" stroke="#99f6e4"></use>
+              <use href="#spoke3" stroke="#c7d2fe"></use>
+              <use href="#spoke4" stroke="#ddd6fe"></use>
+              <use href="#spoke5" stroke="#fde68a"></use>
+
+              <use href="#spoke1" class="spoke-flow" stroke="#0284c7"></use>
+              <use href="#spoke2" class="spoke-flow" stroke="#0d9488"></use>
+              <use href="#spoke3" class="spoke-flow" stroke="#3730a3"></use>
+              <use href="#spoke4" class="spoke-flow" stroke="#7c3aed"></use>
+              <use href="#spoke5" class="spoke-flow" stroke="#d97706"></use>
+            </g>
+
+            <!-- Spoke Traveling Pulses -->
+            <circle r="3.5" fill="#0284c7"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#spoke1"></mpath></animateMotion></circle>
+            <circle r="3.5" fill="#0d9488"><animateMotion dur="2.8s" begin="0.5s" repeatCount="indefinite"><mpath href="#spoke2"></mpath></animateMotion></circle>
+            <circle r="3.5" fill="#3730a3"><animateMotion dur="3.0s" begin="1.0s" repeatCount="indefinite"><mpath href="#spoke3"></mpath></animateMotion></circle>
+            <circle r="3.5" fill="#7c3aed"><animateMotion dur="2.9s" begin="1.5s" repeatCount="indefinite"><mpath href="#spoke4"></mpath></animateMotion></circle>
+            <circle r="3.5" fill="#d97706"><animateMotion dur="2.7s" begin="2.0s" repeatCount="indefinite"><mpath href="#spoke5"></mpath></animateMotion></circle>
+
+            <!-- Central 360° Hub -->
+            <g>
+              <circle class="core-pulse" cx="500" cy="315" r="118" fill="url(#hubGlow)"></circle>
+              <circle class="ring-spin-cw" cx="500" cy="315" r="95" fill="none" stroke="url(#ringGrad)" stroke-width="2" stroke-dasharray="18 10 6 10" opacity="0.8"></circle>
+              <circle class="ring-spin-ccw" cx="500" cy="315" r="83" fill="none" stroke="#38e8c6" stroke-width="1.5" stroke-dasharray="40 20" opacity="0.7"></circle>
+              <circle cx="500" cy="315" r="72" fill="url(#coreBg)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"></circle>
+              <text x="500" y="314" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.5">360°</text>
+              <text x="500" y="335" text-anchor="middle" fill="#38e8c6" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2">IT SERVICES</text>
+            </g>
+
+            <!-- Node 1: Cloud Services (Top) -->
+            <a href="services.html#cloud" class="eco-node">
+              <rect class="node-card" x="382" y="26" width="236" height="94" rx="12" fill="#ffffff" stroke="#bae6fd" stroke-width="1.2" filter="url(#cardShadow)"></rect>
+              <rect x="382" y="26" width="236" height="4" rx="2" fill="#0284c7"></rect>
+              <circle cx="412" cy="73" r="17" fill="#e0f2fe"></circle>
+              <path d="M405 79h14a3.2 3.2 0 0 0 0-6.4 5.2 5.2 0 0 0-10.2-.8A3.6 3.6 0 0 0 405 79Z" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <text x="440" y="66" fill="#0f172a" font-family="Inter, sans-serif" font-size="13.5" font-weight="600">Cloud Services</text>
+              <text x="440" y="84" fill="#64748b" font-family="Inter, sans-serif" font-size="11">Azure &amp; AWS, Landing Zones</text>
+              <text x="440" y="99" fill="#64748b" font-family="Inter, sans-serif" font-size="11">DevOps &amp; CloudFit FinOps</text>
+            </a>
+
+            <!-- Node 2: Managed Services & Licensing (Right-Top) -->
+            <a href="services.html#licensing" class="eco-node">
+              <rect class="node-card" x="727" y="188" width="236" height="94" rx="12" fill="#ffffff" stroke="#99f6e4" stroke-width="1.2" filter="url(#cardShadow)"></rect>
+              <rect x="727" y="188" width="236" height="4" rx="2" fill="#0d9488"></rect>
+              <circle cx="757" cy="235" r="17" fill="#ccfbf1"></circle>
+              <path d="M757 226l-7 3v5c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9v-5l-7-3Zm-3 8.5 2.2 2.2 4.3-4.3" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <text x="785" y="228" fill="#0f172a" font-family="Inter, sans-serif" font-size="13.5" font-weight="600">Managed &amp; CSP</text>
+              <text x="785" y="246" fill="#64748b" font-family="Inter, sans-serif" font-size="11">24/7 Monitoring, Azure/AWS</text>
+              <text x="785" y="261" fill="#64748b" font-family="Inter, sans-serif" font-size="11">&amp; M365 Subscriptions</text>
+            </a>
+
+            <!-- Node 3: On-Premises IT (Right-Bottom) -->
+            <a href="services.html#onprem" class="eco-node">
+              <rect class="node-card" x="647" y="468" width="236" height="94" rx="12" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#cardShadow)"></rect>
+              <rect x="647" y="468" width="236" height="4" rx="2" fill="#3730a3"></rect>
+              <circle cx="677" cy="515" r="17" fill="#e0e7ff"></circle>
+              <path d="M669 508h16v5.5h-16zm0 8.5h16v5.5h-16zm3-5.8h.5m-.5 8.5h.5" fill="none" stroke="#3730a3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <text x="705" y="508" fill="#0f172a" font-family="Inter, sans-serif" font-size="13.5" font-weight="600">On-Premises IT</text>
+              <text x="705" y="526" fill="#64748b" font-family="Inter, sans-serif" font-size="11">Cabling, Firewalls, Servers,</text>
+              <text x="705" y="541" fill="#64748b" font-family="Inter, sans-serif" font-size="11">Office Setup &amp; AMC</text>
+            </a>
+
+            <!-- Node 4: Software Development (Left-Bottom) -->
+            <a href="services.html#software" class="eco-node">
+              <rect class="node-card" x="117" y="468" width="236" height="94" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#cardShadow)"></rect>
+              <rect x="117" y="468" width="236" height="4" rx="2" fill="#7c3aed"></rect>
+              <circle cx="147" cy="515" r="17" fill="#ede9fe"></circle>
+              <path d="M142 511l-4 4 4 4m10-8 4 4-4 4m-3-10-4 12" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <text x="175" y="508" fill="#0f172a" font-family="Inter, sans-serif" font-size="13.5" font-weight="600">Software &amp; Web</text>
+              <text x="175" y="526" fill="#64748b" font-family="Inter, sans-serif" font-size="11">Custom Full-Stack Apps,</text>
+              <text x="175" y="541" fill="#64748b" font-family="Inter, sans-serif" font-size="11">Portals &amp; Corporate Sites</text>
+            </a>
+
+            <!-- Node 5: Email Services (Left-Top) -->
+            <a href="services.html#m365" class="eco-node">
+              <rect class="node-card" x="37" y="188" width="236" height="94" rx="12" fill="#ffffff" stroke="#fde68a" stroke-width="1.2" filter="url(#cardShadow)"></rect>
+              <rect x="37" y="188" width="236" height="4" rx="2" fill="#d97706"></rect>
+              <circle cx="67" cy="235" r="17" fill="#fef3c7"></circle>
+              <path d="M59 229h16v12H59zm0 1 8 5.5 8-5.5" fill="none" stroke="#d97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <text x="95" y="228" fill="#0f172a" font-family="Inter, sans-serif" font-size="13.5" font-weight="600">Email &amp; M365</text>
+              <text x="95" y="246" fill="#64748b" font-family="Inter, sans-serif" font-size="11">Tenant Setup, Defender,</text>
+              <text x="95" y="261" fill="#64748b" font-family="Inter, sans-serif" font-size="11">Intune &amp; Zero-Trust</text>
+            </a>
+          </svg>
